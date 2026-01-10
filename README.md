@@ -1,44 +1,41 @@
-# .
+# 🧠 Mental Health & Wellness Companion
 
-This template should help get you started developing with Vue 3 in Vite.
+A modern, web-based wellness awareness platform designed to provide users with tools for mindfulness and immediate emotional support through AI-powered messages.
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 👥 Team Members
 
-## Recommended Browser Setup
+* **[Insert Name 1]** – Project Manager / Lead Developer
+* **[Insert Name 2]** – UI/UX Designer / Documentation
+* **[Insert Name 3]** – QA Engineer (Optional)
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+---
 
-## Customize configuration
+## 📝 Project Description
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+The **Mental Health & Wellness Companion** is built using **Vue 3** and **Vite**. It serves as a digital safe space where users can access breathing exercises, wellness tips, and an AI-driven chat interface. The project focuses on clean architecture, responsive design, and smooth user transitions.
 
-## Project Setup
+---
 
-```sh
-npm install
-```
+## 🗺️ Project Pages
 
-### Compile and Hot-Reload for Development
+| Page | Purpose |
+| :--- | :--- |
+| **🏠 Home** | Introduction and a welcoming hero section. |
+| **🫁 Breathing** | Visual guided breathing exercise for stress relief. |
+| **🌱 Wellness** | A curated collection of daily health and mindset tips. |
+| **🤖 AI Support** | Real-time chat interface for supportive guidance. |
 
-```sh
-npm run dev
-```
+---
 
-### Compile and Minify for Production
+## 🚀 Technical Setup
 
-```sh
-npm run build
-```
+### Prerequisites
+* Node.js (Latest LTS)
+* npm
 
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/](https://github.com/)[YOUR-ORG]/mental-health-wellness-app.
