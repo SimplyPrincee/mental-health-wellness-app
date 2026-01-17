@@ -6,8 +6,3 @@ export const fallbackMessages = [
   "Pause. Breathe. Continue when you're ready.",
   "Be kind to yourself. You're learning and growing.",
 ];
-
-import { fallbackMessages } from './fallbackMessages'
-
-const msg = fallbackMessages[Math.floor(Math.random() * fallbackMessages.length)]
-console.log(msg)
