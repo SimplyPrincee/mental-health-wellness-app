@@ -6,9 +6,9 @@ A modern, web-based wellness awareness platform designed to provide users with t
 
 ## 👥 Team Members
 
-* **[Insert Name 1]** – Project Manager / Lead Developer
-* **[Insert Name 2]** – UI/UX Designer / Documentation
-* **[Insert Name 3]** – QA Engineer (Optional)
+* **[SimplyPrincee]** – Project Manager / Lead Developer
+* **[SimplyPrincee]** – UI/UX Designer / Documentation
+* **[SimplyPrincee]** – QA Engineer (Optional)
 
 ---
 
